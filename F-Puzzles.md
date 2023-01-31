@@ -1,4 +1,9 @@
-F-Puzzles
+# F-Puzzles
 
-Author: Eric Fox
-URL: https://f-puzzles.com
+## Details
+| | |
+| --- | --- |
+| Author | Eric Fox |
+| URL | https://f-puzzles.com |
+| Puzzle Setting | Yes |
+| Source | N/A |

@@ -1,4 +1,9 @@
-SudokuPad
+# Sven's SudokuPad
 
-Author: Sven Neumann
-URL: https://sudokupad.app
+## Details
+| | |
+| --- | --- |
+| Author | Sven Neumann|
+| URL | https://sudokupad.app |
+| Puzzle Setting | No |
+| Source | N/A |

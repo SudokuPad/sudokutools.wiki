@@ -1,3 +1,3 @@
 SudokuPad
 
-URL: [https://sudokupad.app]
+URL: https://sudokupad.app

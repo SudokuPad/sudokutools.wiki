@@ -22,4 +22,8 @@ Welcome to the SudokutTools wiki!
 | [Unshackling Sudokus & Puzzles](https://www.youtube.com/@unshacklingsudokuspuzzles) | Solving, tutorials & Wordle shorts |
 | [Sven Codes](https://www.youtube.com/@SvenCodes) | [SudokuPad](Sven's-SudokuPad) dev live streams |
 
-
+## List OF Puzzling Discord Servers
+| Server | Focus |
+| --- | --- |
+| [CTC Community](https://discord.gg/BbN89j5) | CtC discussion, puzzle setting and solving |
+| [Puzzle Plaza](https://discord.gg/HhzbynDR) | Home of many puzzling Youtubers |

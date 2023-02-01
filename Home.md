@@ -14,6 +14,7 @@ Welcome to the SudokutTools wiki!
 | [Sudoku Solver](https://github.com/dclamage/SudokuSolver) | Puzzle setting aid that integrates with other tools |
 | [World Puzzle Federation](https://www.worldpuzzle.org/) | Puzzle community and tournaments |
 | [Logic Masters Germany](https://logic-masters.de/?chlang=en) | Puzzle publishing |
+| [Reddit Sudoku Wiki](https://www.reddit.com/r/sudoku/wiki/) | Reddit's r/Sudoku wiki |
 
 
 ## List Of Puzzling YouTube Channels

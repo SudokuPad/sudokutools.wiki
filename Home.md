@@ -9,7 +9,11 @@ Welcome to the SudokutTools wiki!
 | [Sudoku Studio](https://www.sudokustudio.net/) |
 
 ## List Of Puzzle Resources
-* [Sudoku Solver](https://github.com/dclamage/SudokuSolver) Puzzle setting aid that integrates with other tools
+| Link| Focus |
+| --- | --- |
+| [Sudoku Solver](https://github.com/dclamage/SudokuSolver) | Puzzle setting aid that integrates with other tools |
+| [World Puzzle Federation](https://www.worldpuzzle.org/) | Puzzle community and tournaments |
+
 
 ## List Of Puzzling YouTube Channels
 | Channel | Focus |
@@ -27,3 +31,4 @@ Welcome to the SudokutTools wiki!
 | --- | --- |
 | [CTC Community](https://discord.gg/BbN89j5) | CtC discussion, puzzle setting and solving |
 | [Puzzle Plaza](https://discord.gg/HhzbynDR) | Home of many puzzling Youtubers |
+| [WPF - World Puzzle Federation](https://discord.gg/NM9xn6Rm9k) | Community server for the [WPF](https://www.worldpuzzle.org/) |

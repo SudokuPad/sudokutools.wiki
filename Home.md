@@ -13,6 +13,7 @@ Welcome to the SudokutTools wiki!
 | --- | --- |
 | [Sudoku Solver](https://github.com/dclamage/SudokuSolver) | Puzzle setting aid that integrates with other tools |
 | [World Puzzle Federation](https://www.worldpuzzle.org/) | Puzzle community and tournaments |
+| [Logic Masters Germany](https://logic-masters.de/?chlang=en) | Puzzle publishing |
 
 
 ## List Of Puzzling YouTube Channels

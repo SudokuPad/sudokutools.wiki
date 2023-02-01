@@ -10,3 +10,15 @@ Welcome to the SudokutTools wiki!
 
 ## List Of Puzzle Resources
 * [Sudoku Solver](https://github.com/dclamage/SudokuSolver) Puzzle setting aid that integrates with other tools
+
+## List Of Puzzling YouTube Channels
+| Channel | Focus |
+| --- | --- |
+| [Cracking The Cryptic](https://www.youtube.com/CrackingTheCryptic) | Puzzle solving |
+| [BremSter](https://www.youtube.com/BremSterPuzzles) | Solving & tutorials |
+| [Rangsk](https://www.youtube.com/Rangsk) | Solving live streams & shorts |
+| [Scott Stro-solves](https://www.youtube.com/@StroSolves) | Sudoku long-form and Wordle shorts |
+| [zetamath does puzzles](https://www.youtube.com/@zetamathdoespuzzles) | Solving & live streams |
+| [Unshackling Sudokus & Puzzles](https://www.youtube.com/@unshacklingsudokuspuzzles) | Solving, tutorials & Wordle shorts |
+
+

@@ -1,18 +1,9 @@
 Welcome to the sudokutools wiki!
 
 ## List Of Puzzle Solving Tools
-| Name |
-| --- |
-| [SudokuPad](Sven's-SudokuPad) |
-| [f-puzzles](F-Puzzles) |
+| Setting & Solving | Solving Only |
+| --- | --- |
+| [f-puzzles](F-Puzzles) | [SudokuPad](Sven's-SudokuPad) |
 | [Penpa+](Penpa) |
-| Sudoku Labs |
-| Sudoku Studio |
-
-## List Of Puzzle Setting Tools
-| Name |
-| --- |
-| [f-puzzles](F-Puzzles) |
-| [Penpa+](Penpa) |
-| Sudoku Labs |
-| Sudoku Studio |
+| [Sudoku Lab](https://sudokulab.net/) |
+| [Sudoku Studio](https://www.sudokustudio.net/) |

@@ -16,6 +16,7 @@ Welcome to the SudokutTools wiki!
 | [World Puzzle Federation](https://www.worldpuzzle.org/) | Puzzle community and tournaments |
 | [Logic Masters Germany](https://logic-masters.de/?chlang=en) | Puzzle publishing |
 | [Reddit Sudoku Wiki](https://www.reddit.com/r/sudoku/wiki/) | Reddit's r/Sudoku wiki |
+| [Penpa+ import for SudokuPad](https://marktekfan.github.io/sudokupad-penpa-import/) | Import penpa format puzzles into SudokuPad |
 
 
 ## List Of Puzzling YouTube Channels
@@ -29,7 +30,7 @@ Welcome to the SudokutTools wiki!
 | [Unshackling Sudokus & Puzzles](https://www.youtube.com/@unshacklingsudokuspuzzles) | Solving, tutorials & Wordle shorts |
 | [Sven Codes](https://www.youtube.com/@SvenCodes) | [SudokuPad](Sven's-SudokuPad) dev live streams |
 
-## List OF Puzzling Discord Servers
+## List Of Puzzling Discord Servers
 | Server | Focus |
 | --- | --- |
 | [CTC Community](https://discord.gg/BbN89j5) | CtC discussion, puzzle setting and solving |

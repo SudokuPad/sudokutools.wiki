@@ -20,6 +20,6 @@ Welcome to the SudokutTools wiki!
 | [Scott Stro-solves](https://www.youtube.com/@StroSolves) | Sudoku long-form and Wordle shorts |
 | [zetamath does puzzles](https://www.youtube.com/@zetamathdoespuzzles) | Solving & live streams |
 | [Unshackling Sudokus & Puzzles](https://www.youtube.com/@unshacklingsudokuspuzzles) | Solving, tutorials & Wordle shorts |
-| [Sven Codes](https://www.youtube.com/@SvenCodes) | [SudokuPad](Sven's-SudokuPad)dev live streams |
+| [Sven Codes](https://www.youtube.com/@SvenCodes) | [SudokuPad](Sven's-SudokuPad) dev live streams |
 
 

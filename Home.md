@@ -7,6 +7,7 @@ Welcome to the SudokutTools wiki!
 | [Penpa+](Penpa) |
 | [Sudoku Lab](https://sudokulab.net/) |
 | [Sudoku Studio](https://www.sudokustudio.net/) |
+| [SudokuExchange](https://sudokuexchange.com/play/) |
 
 ## List Of Puzzle Resources
 | Link| Focus |

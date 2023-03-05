@@ -1,3 +1,5 @@
+[Live stream about this page](https://www.youtube.com/watch?v=Ky25kGYZPN4)
+
 ## How to propose a new feature?
 * Detailed description of how a concrete implementation might work
 * Why feature is enjoyable and setters would want to use it

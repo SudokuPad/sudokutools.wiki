@@ -17,6 +17,12 @@
 5. Rough alpha implementation on SudokuPad
 6. Beta implementation on SudokuPad
 
+## Properties of High Quality Features
+1. Interactions should be reversible and have minimal negative consequences
+2. Interactions should not be time-dependent
+3. Cause and effect should be easily deducible and understandable
+4. Effect should be predictable and testable by setter
+
 ## High-Level Concepts
 ### Multiple Phases
 * Solve one kind of puzzle to reveal another
@@ -197,6 +203,8 @@
 * Lights Out
 
 * Pac-man
+
+* Frogger
 
 * Interactive Elements
 	* Press button or spin wheel

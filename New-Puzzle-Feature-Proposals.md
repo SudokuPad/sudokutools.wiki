@@ -33,6 +33,15 @@
 * Moving critters or characters
 * Labyrinths or game maps for tower defense, marble run, etc
 
+### Animated Characters
+* Player character controlled in some fashion interacting with board
+* Critters interacting with board and acting in some predictable fashion
+
+### Dynamic Cell
+* Cells can change or affect other parts of puzzle
+* Cell could be forming part of a machine or mechanism
+* Cell could change and react to other things in puzzle
+
 ## Rough Feature Ideas
 * Fog Of War! (done!)
 
@@ -186,6 +195,8 @@
 * Connect Four
 
 * Lights Out
+
+* Pac-man
 
 * Interactive Elements
 	* Press button or spin wheel

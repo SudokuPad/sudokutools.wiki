@@ -7,3 +7,5 @@
 | URL | https://sudokupad.app |
 | Puzzle Setting | No |
 | Source | N/A |
+
+[New Feature Proposals](New-Feature-Proposals)

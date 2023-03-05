@@ -6,6 +6,9 @@
 * How can this be expanded and generalized to combine with other features and puzzle types
 * What are potential conflicts and issues
 
+## Feature Proposals
+[Sven's SudokuPad New Feature Ideas (Google Sheets)](https://docs.google.com/spreadsheets/d/1F1FMpOWHOW7hRScUj6SK85Ux9WChIboTaXxNu2m3GhU/edit)
+
 ## How to test feature concepts?
 1. Description and annotated screenshots
 2. Theatre of mind, imagine rules, etc
@@ -29,9 +32,6 @@
 ### Puzzle as environment
 * Moving critters or characters
 * Labyrinths or game maps for tower defense, marble run, etc
-
-## Feature Suggestions
-[Sven's SudokuPad New Feature Ideas (Google Sheets)](https://docs.google.com/spreadsheets/d/1F1FMpOWHOW7hRScUj6SK85Ux9WChIboTaXxNu2m3GhU/edit)
 
 ## Rough Feature Ideas
 - Fog Of War! (done!)

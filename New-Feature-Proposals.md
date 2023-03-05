@@ -13,3 +13,21 @@
 4. Implementation via extension or user script
 5. Rough alpha implementation on SudokuPad
 6. Beta implementation on SudokuPad
+
+## High-Level Concepts
+### Multiple Phases
+* Solve one kind of puzzle to reveal another
+* E.g. shading -> sudoku
+
+### Simple puzzle, animated reward
+* Perhaps even interactive reward
+* Marble Run, etc
+
+### Multiple puzzles connected by external factors
+* Puzzle packs, CYOA
+
+### Puzzle as environment
+* Moving critters or characters
+* Labyrinths or game maps for tower defense, marble run, etc
+
+

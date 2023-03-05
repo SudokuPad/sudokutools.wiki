@@ -30,6 +30,8 @@
 * Moving critters or characters
 * Labyrinths or game maps for tower defense, marble run, etc
 
+## Feature Suggestions
+[Sven's SudokuPad New Feature Ideas (Google Sheets)](https://docs.google.com/spreadsheets/d/1F1FMpOWHOW7hRScUj6SK85Ux9WChIboTaXxNu2m3GhU/edit)
 
 ## Rough Feature Ideas
 - Fog Of War! (done!)

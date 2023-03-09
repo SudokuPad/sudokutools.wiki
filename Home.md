@@ -1,5 +1,7 @@
 Welcome to the SudokutTools wiki!
 
+[More about Puzzle Formats](Puzzle-Formats)
+
 ## List Of Puzzle Solving Tools
 | Setting & Solving | Solving Only |
 | --- | --- |
@@ -17,7 +19,6 @@ Welcome to the SudokutTools wiki!
 | [Logic Masters Germany](https://logic-masters.de/?chlang=en) | Puzzle publishing |
 | [Reddit Sudoku Wiki](https://www.reddit.com/r/sudoku/wiki/) | Reddit's r/Sudoku wiki |
 | [Penpa+ import for SudokuPad](https://marktekfan.github.io/sudokupad-penpa-import/) | Import penpa format puzzles into SudokuPad |
-
 
 ## List Of Puzzling YouTube Channels
 | Channel | Focus |

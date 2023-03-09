@@ -8,4 +8,5 @@ Puzzles are stored in a variety of formats with different characteristics and tr
 
 
 ## Tool & Libraries
-* SCL decoder from Daniel Silverstones Linkdoku [linkdoku/puzzleutils](https://github.com/kinnison/linkdoku/tree/main/puzzleutils)
+* `scl` decoder from Daniel Silverstones Linkdoku: [linkdoku/puzzleutils](https://github.com/kinnison/linkdoku/tree/main/puzzleutils)
+* `fpuz` to `scl` transcoder used by [Sven's SudokuPad](Sven's-SudokuPad): [fpuzzlesdecoder.js](https://github.com/SudokuPad/sudokutools/blob/main/src/fpuzzlesdecoder.js)

@@ -8,4 +8,6 @@
 | Puzzle Setting | No |
 | Source | N/A |
 
-## [New Puzzle Feature Proposals](New-Puzzle-Feature-Proposals)
+[New Puzzle Feature Proposals](New-Puzzle-Feature-Proposals)
+[SudokuPad Issue Tracker](https://github.com/SudokuPad/sudokupad-web-issues/issues)
+

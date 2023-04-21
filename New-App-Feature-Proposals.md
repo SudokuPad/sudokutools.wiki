@@ -13,6 +13,6 @@ To enable a setter to include some amount of javascript with a puzzle to impleme
 * Make this a manual process.
 	> Puzzles can be submitted and moderators will determine if safe. Puzzle would be published on server. Testing by setter still an issue
 * Make this a special client on different domain.
-	Allows separation of "safe" and "unsafe" puzzle environments. Makes setting and testing easier. Still dangerous for solver.
+	> Allows separation of "safe" and "unsafe" puzzle environments. Makes setting and testing easier. Still dangerous for solver.
 * Create a tight API or even custom language subset.
-	Could solve many issues, but much more complex to implement. Might still have "hidden/unknown" dangers.
+	> Could solve many issues, but much more complex to implement. Might still have "hidden/unknown" dangers.

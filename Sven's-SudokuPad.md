@@ -8,4 +8,4 @@
 | Puzzle Setting | No |
 | Source | N/A |
 
-## [New Feature Proposals](New-Feature-Proposals)
+## [New Puzzle Feature Proposals](New-Feature-Puzzle-Proposals)

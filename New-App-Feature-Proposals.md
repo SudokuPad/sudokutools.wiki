@@ -9,9 +9,9 @@ To enable a setter to include some amount of javascript with a puzzle to impleme
 
 ### Potential approaches:
 * Make this "opt-in" for the solver.
-	This would push responsibility on them. Perhaps show source code to them.
+	> This would push responsibility on them. Perhaps show source code to them.
 * Make this a manual process.
-	Puzzles can be submitted and moderators will determine if safe. Puzzle would be published on server. Testing by setter still an issue
+	> Puzzles can be submitted and moderators will determine if safe. Puzzle would be published on server. Testing by setter still an issue
 * Make this a special client on different domain.
 	Allows separation of "safe" and "unsafe" puzzle environments. Makes setting and testing easier. Still dangerous for solver.
 * Create a tight API or even custom language subset.

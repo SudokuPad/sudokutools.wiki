@@ -10,6 +10,7 @@ Welcome to the SudokutTools wiki!
 | [Sudoku Lab](https://sudokulab.net/) |
 | [Sudoku Studio](https://www.sudokustudio.net/) |
 | [SudokuExchange](https://sudokuexchange.com/play/) |
+| [SudokuMaker](https://sudokumaker.app/) |
 
 ## List Of Puzzle Resources
 | Link| Focus |

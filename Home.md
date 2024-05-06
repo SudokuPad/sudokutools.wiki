@@ -1,6 +1,4 @@
-# Sudoku Tools Wiki
-
-Welcome to the Sudokut Tools wiki!
+# Welcome to the sudokutools wiki
 
 [More about Puzzle Formats](Puzzle-Formats)
 

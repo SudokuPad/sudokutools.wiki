@@ -6,7 +6,7 @@ Welcome to the SudokutTools wiki!
 | Setting & Solving | Solving Only |
 | --- | --- |
 | [f-puzzles](F-Puzzles) | [Sven's SudokuPad](Sven's-SudokuPad) |
-| [Penpa+](Penpa) |
+| [Penpa+](Penpa) | [PuzzleTV](PuzzleTV) |
 | [Sudoku Lab](https://sudokulab.net/) |
 | [Sudoku Studio](https://www.sudokustudio.net/) |
 | [SudokuExchange](https://sudokuexchange.com/play/) |

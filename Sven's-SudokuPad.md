@@ -3,7 +3,7 @@
 ## Details
 | | |
 | --- | --- |
-| Author | Sven Neumann|
+| Author | Sven Neumann |
 | URL | https://sudokupad.app |
 | Puzzle Setting | No |
 | Source | N/A |

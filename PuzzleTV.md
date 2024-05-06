@@ -5,7 +5,7 @@
 | --- | --- |
 | Author | Chameleon |
 | URL | https://yusitnikov.github.io/puzzletv/#puzzles |
-| Puzzle Setting | No (Maybe?) |
+| Puzzle Setting | No |
 | Source | [github.com/yusitnikov/puzzletv](https://github.com/yusitnikov/puzzletv) |
 
 ## Description
